@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+evaluate
+shap
+scikit-learn
+pandas
+numpy
+matplotlib
+accelerate
+kagglehub
